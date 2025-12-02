@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "403995118266",
+    "project_id": "dominga-dce93",
+    "storage_bucket": "dominga-dce93.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:403995118266:android:bb18863b43c9276f569083",
+        "android_client_info": {
+          "package_name": "com.app.dominga"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "403995118266-jjrvd2rnp2me9393gmvkutb8v5j2iqkj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBDLQobzdL2Vv2UpQsV1gZWXzr33BOZ8Os"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "403995118266-jjrvd2rnp2me9393gmvkutb8v5j2iqkj.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
